@@ -1,0 +1,9 @@
+{
+  "clauseTemplates": {
+    "declarative": ["SUBJ", "AUX", "NEG", "VERB", "OBJ", "COMP"]
+  },
+  "phrasePatterns": {
+    "NP": ["DET?", "ADJ*", "NOUN|PRON"],
+    "VP": ["AUX?", "NEG?", "VERB"]
+  }
+}

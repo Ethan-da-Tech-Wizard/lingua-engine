@@ -1,0 +1,32 @@
+{
+  "hi": {
+    "app_title": "लिंगुआ इंजन — ऑफ़लाइन भाषा मंच",
+    "nav_course": "1-घंटा क्रैश कोर्स",
+    "nav_dict": "शब्दकोश व खोज",
+    "nav_laws": "व्याकरण नियम (Laws)",
+    "nav_builder": "वाक्य निर्माता व जाँच",
+    "nav_chat": "ऑफ़लाइन द्विभाषी चैट",
+    "label_ui_lang": "ऐप भाषा",
+    "label_src_lang": "स्रोत भाषा",
+    "label_tgt_lang": "लक्ष्य भाषा",
+    "status_valid": "व्याकरणिक रूप से सही (VALID)",
+    "status_invalid": "व्याकरण त्रुटि मिली (NEEDS FIX)",
+    "btn_check": "वाक्य जाँचें",
+    "btn_apply_fix": "सही वाक्य लागू करें"
+  },
+  "hi-Latn": {
+    "app_title": "Lingua Engine — Offline Bhasha Platform",
+    "nav_course": "1-Hour Crash Course",
+    "nav_dict": "Dictionary & Search",
+    "nav_laws": "Grammar Laws",
+    "nav_builder": "Sentence Builder & Check",
+    "nav_chat": "Offline Dual-User Chat",
+    "label_ui_lang": "UI Language",
+    "label_src_lang": "Source Language",
+    "label_tgt_lang": "Target Language",
+    "status_valid": "Grammatically Valid (SAHI)",
+    "status_invalid": "Grammar Error Found (SUDHAAR CHAHIYE)",
+    "btn_check": "Sentence Check Karein",
+    "btn_apply_fix": "Sahi Sentence Apply Karein"
+  }
+}

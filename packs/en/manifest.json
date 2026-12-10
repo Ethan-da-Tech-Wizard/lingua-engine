@@ -1,0 +1,22 @@
+{
+  "id": "en",
+  "name": {
+    "en": "English",
+    "hi": "अंग्रेज़ी",
+    "hi-Latn": "English"
+  },
+  "scripts": ["Latn"],
+  "defaultScript": "Latn",
+  "direction": "ltr",
+  "canonicalOrder": "SVO",
+  "adpositionType": "preposition",
+  "features": {
+    "number": ["sg", "pl"],
+    "person": ["1", "2", "3"],
+    "case": ["nominative", "accusative"]
+  },
+  "tokenizer": {
+    "mode": "whitespace_punct",
+    "unicodeNorm": "NFC"
+  }
+}

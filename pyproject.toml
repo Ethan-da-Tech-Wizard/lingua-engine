@@ -1,0 +1,11 @@
+[project]
+name = "lingua-engine"
+version = "0.1.0"
+description = "Offline-first, open-source, language-agnostic learning, dictionary, deterministic grammar engine, and ephemeral-key chat platform."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

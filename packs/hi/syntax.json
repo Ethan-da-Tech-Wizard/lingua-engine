@@ -1,0 +1,18 @@
+{
+  "clauseTemplates": {
+    "declarative": ["SUBJ", "IOBJ", "OBJ", "COMP", "NEG", "VERB", "AUX"],
+    "interrogative": ["Q_PART", "SUBJ", "IOBJ", "OBJ", "COMP", "NEG", "VERB", "AUX"]
+  },
+  "phrasePatterns": {
+    "NP": ["DET?", "ADJ*", "NOUN|PRON", "POSTP?"],
+    "VP": ["NEG?", "VERB", "AUX?"]
+  },
+  "agreementController": {
+    "default": "SUBJ",
+    "ergativeOverride": {
+      "ifSubjHasPostp": "ने",
+      "controller": "OBJ",
+      "fallback": { "gender": "m", "number": "sg" }
+    }
+  }
+}

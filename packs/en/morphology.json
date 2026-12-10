@@ -1,0 +1,42 @@
+{
+  "paradigms": {
+    "be_present": {
+      "1.sg": "am",
+      "3.sg": "is",
+      "2.sg": "are",
+      "2.pl": "are",
+      "1.pl": "are",
+      "3.pl": "are"
+    },
+    "be_past": {
+      "1.sg": "was",
+      "3.sg": "was",
+      "2.sg": "were",
+      "2.pl": "were",
+      "1.pl": "were",
+      "3.pl": "were"
+    },
+    "pronoun_to_nom": {
+      "me": "I",
+      "him": "he",
+      "her": "she",
+      "us": "we",
+      "them": "they"
+    },
+    "pronoun_to_acc": {
+      "i": "me",
+      "he": "him",
+      "she": "her",
+      "we": "us",
+      "they": "them"
+    },
+    "npi_to_any": {
+      "nothing": "anything",
+      "nobody": "anybody",
+      "nowhere": "anywhere",
+      "none": "any"
+    }
+  },
+  "vowel_onset_exceptions": ["hour", "honest", "honor", "honour", "heir"],
+  "consonant_onset_exceptions": ["university", "uniform", "unicorn", "union", "european", "one", "user", "useful"]
+}

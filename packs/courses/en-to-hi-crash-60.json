@@ -1,0 +1,223 @@
+{
+  "id": "en-to-hi-crash-60",
+  "learner_lang": "en",
+  "target_lang": "hi",
+  "title": "Hindi Crash Course — For English Speakers Learning Hindi",
+  "subtitle": "Non-school, pattern-first 60-minute crash course to read, phonetically type, and speak real Hindi.",
+  "duration_min": 60,
+  "script_profile": {
+    "target_script": "Deva",
+    "direction": "ltr",
+    "input_modes": ["hinglish", "devanagari"]
+  },
+  "modules": [
+    {
+      "id": "m1",
+      "index": 1,
+      "title": "0–10 min: Sound Code & Phonetic Typing",
+      "duration_min": 10,
+      "pattern_formula": "100% Phonetic Grid: Letters hang from the top bar (shirorekha). Consonants have built-in 'a' (क = ka); vowel marks (matras) snap on: का (kaa), कि (ki), की (kii), कु (ku), के (ke), को (ko).",
+      "key_points": [
+        "No silent letters or weird spelling tricks like English ('knife', 'through'). What you see is what you say.",
+        "Aspiration matters: क (k, no puff) vs ख (kh, strong puff of air). Hold your hand in front of your mouth to feel it.",
+        "Phonetic Typing Hack: Type Romanized Hinglish (e.g. 'namaste', 'paani', 'chaay') and our live IME snaps it straight into Devanagari."
+      ],
+      "examples": [
+        { "target": "नमस्ते", "translit": "namaste", "literal": "greetings", "natural": "Hello / Greetings" },
+        { "target": "पानी", "translit": "paani", "literal": "water", "natural": "Water" },
+        { "target": "चाय", "translit": "chaay", "literal": "tea", "natural": "Tea / Chai" },
+        { "target": "नाम", "translit": "naam", "literal": "name", "natural": "Name" }
+      ],
+      "drills": [
+        {
+          "type": "phonetic_type",
+          "prompt": "Type 'Hello' in Hindi (phonetic: namaste)",
+          "expected_target": "नमस्ते",
+          "accepted_roman": ["namaste"],
+          "hint": "Type: namaste"
+        },
+        {
+          "type": "phonetic_type",
+          "prompt": "Type 'Water' in Hindi (phonetic: paani)",
+          "expected_target": "पानी",
+          "accepted_roman": ["paani", "pani"],
+          "hint": "Long 'aa' + long 'ii': paani"
+        },
+        {
+          "type": "phonetic_type",
+          "prompt": "Type 'Name' in Hindi (phonetic: naam)",
+          "expected_target": "नाम",
+          "accepted_roman": ["naam", "nam"],
+          "hint": "Type: naam"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "index": 2,
+      "title": "10–20 min: The SOV Flip & 'To Be' Engine",
+      "duration_min": 10,
+      "pattern_formula": "[Subject] + [Object / Description] + [Verb at the END]  |  मैं→हूँ, तुम→हो, यह/वह→है, आप/हम/वे→हैं",
+      "key_points": [
+        "Flip English SVO ('I am fine') into Hindi SOV ('I fine am' → मैं ठीक हूँ).",
+        "Instant Negation: drop नहीं (nahin) right before the verb → मैं ठीक नहीं हूँ (I am not fine).",
+        "Instant Yes/No Question: stick क्या (kya) at the very front → क्या आप ठीक हैं? (Are you fine?)."
+      ],
+      "examples": [
+        { "target": "मैं ठीक हूँ", "translit": "main theek hoon", "literal": "I fine am", "natural": "I am fine" },
+        { "target": "आप खुश हैं", "translit": "aap khush hain", "literal": "You(polite) happy are", "natural": "You are happy" },
+        { "target": "क्या आप तैयार हैं?", "translit": "kya aap taiyaar hain?", "literal": "[Q] you ready are?", "natural": "Are you ready?" },
+        { "target": "यह अच्छा है", "translit": "yah achha hai", "literal": "This good is", "natural": "This is good" }
+      ],
+      "drills": [
+        {
+          "type": "slot_build",
+          "prompt": "Build: 'I am fine' (Remember SOV: verb at the end!)",
+          "tiles": ["हूँ", "मैं", "ठीक"],
+          "expected_target": "मैं ठीक हूँ",
+          "hint": "Subject (मैं) + Fine (ठीक) + Am (हूँ)"
+        },
+        {
+          "type": "phonetic_type",
+          "prompt": "Type: 'I am a student' (main chhatra hoon)",
+          "expected_target": "मैं छात्र हूँ",
+          "accepted_roman": ["main chhatra hoon", "main chatra hoon", "mein chhatra hoon"],
+          "hint": "मैं (main) + छात्र (chhatra) + हूँ (hoon)"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "index": 3,
+      "title": "20–30 min: Everyday Actions (-ता / -ती / -ते)",
+      "duration_min": 10,
+      "pattern_formula": "Drop -ना from verb → Stem + ता (masc sg) / ती (fem) / ते (plural or polite आप) + हूँ/है/हैं",
+      "key_points": [
+        "8 Power Verbs: करना (do), जाना (go), खाना (eat), पीना (drink), बोलना (speak), समझना (understand), सीखना (learn), पढ़ना (read).",
+        "Example: खाना (to eat) → stem खा → मैं खाता हूँ (I [m] eat) / मैं खाती हूँ (I [f] eat) / हम खाते हैं (we eat).",
+        "This single formula covers almost every habitual present-tense sentence in daily Hindi."
+      ],
+      "examples": [
+        { "target": "मैं हिंदी सीखता हूँ", "translit": "main hindi seekhta hoon", "literal": "I Hindi learn-m am", "natural": "I learn Hindi (masc speaker)" },
+        { "target": "लड़की किताब पढ़ती है", "translit": "ladki kitaab padhti hai", "literal": "Girl book read-f is", "natural": "The girl reads a book" },
+        { "target": "हम चाय पीते हैं", "translit": "hum chaay peete hain", "literal": "We tea drink-pl are", "natural": "We drink tea" }
+      ],
+      "drills": [
+        {
+          "type": "slot_build",
+          "prompt": "Build: 'I eat an apple' (Masc: मैं सेब खाता हूँ)",
+          "tiles": ["खाता", "मैं", "हूँ", "सेब"],
+          "expected_target": "मैं सेब खाता हूँ",
+          "hint": "SOV: Subject (मैं) + Object (सेब) + Verb (खाता) + Aux (हूँ)"
+        },
+        {
+          "type": "phonetic_type",
+          "prompt": "Type: 'I drink tea' (main chaay peeta hoon)",
+          "expected_target": "मैं चाय पीता हूँ",
+          "accepted_roman": ["main chaay peeta hoon", "main chai peeta hoon", "main chai pita hoon"],
+          "hint": "main chaay peeta hoon"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "index": 4,
+      "title": "30–40 min: Right Now (रहा/रही) & Needs (चाहिए)",
+      "duration_min": 10,
+      "pattern_formula": "Happening Now: [Stem] + रहा/रही/रहे + हूँ/है/हैं  |  Survival Hack: मुझे [X] चाहिए (I need/want X)",
+      "key_points": [
+        "To say you are doing something RIGHT NOW, swap -ता/-ती/-ते for रहा/रही/रहे: मैं जा रहा हूँ (I am going now).",
+        "The Ultimate Survival Phrase: मुझे [thing] चाहिए (mujhe [thing] chahiye) = 'To me [thing] is needed' = I want/need [thing].",
+        "Note the fusion law (HI-CASE-001): never say 'मैं को' — always fuse it into मुझे (mujhe)."
+      ],
+      "examples": [
+        { "target": "मुझे पानी चाहिए", "translit": "mujhe paani chahiye", "literal": "To-me water needed", "natural": "I need water" },
+        { "target": "मुझे मदद चाहिए", "translit": "mujhe madad chahiye", "literal": "To-me help needed", "natural": "I need help" },
+        { "target": "मैं हिंदी सीख रहा हूँ", "translit": "main hindi seekh raha hoon", "literal": "I Hindi learning am", "natural": "I am learning Hindi right now" }
+      ],
+      "drills": [
+        {
+          "type": "slot_build",
+          "prompt": "Build: 'I need water'",
+          "tiles": ["चाहिए", "पानी", "मुझे"],
+          "expected_target": "मुझे पानी चाहिए",
+          "hint": "मुझे (to me) + पानी (water) + चाहिए (needed)"
+        },
+        {
+          "type": "phonetic_type",
+          "prompt": "Type: 'I need help' (mujhe madad chahiye)",
+          "expected_target": "मुझे मदद चाहिए",
+          "accepted_roman": ["mujhe madad chahiye", "mujhe madad chahie"],
+          "hint": "mujhe madad chahiye"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "index": 5,
+      "title": "40–50 min: Postpositions & K-Questions",
+      "duration_min": 10,
+      "pattern_formula": "Postpositions go AFTER the noun: में (in), पर (on), से (from), को (to)  |  K-Words sit right before the verb!",
+      "key_points": [
+        "English uses PRE-positions ('in the house'). Hindi uses POST-positions ('house in' → घर में).",
+        "Oblique Law (HI-CASE-002): Masculine -आ nouns flip to -ए before a postposition: लड़का → लड़के को, कमरा → कमरे में.",
+        "K-Questions: क्या (what), कौन (who), कहाँ (where), कब (when), क्यों (why), कैसे (how), कितना (how much)."
+      ],
+      "examples": [
+        { "target": "आपका नाम क्या है?", "translit": "aapka naam kya hai?", "literal": "Your name what is?", "natural": "What is your name?" },
+        { "target": "बाज़ार कहाँ है?", "translit": "bazaar kahaan hai?", "literal": "Market where is?", "natural": "Where is the market?" },
+        { "target": "कमरे में पानी है", "translit": "kamre mein paani hai", "literal": "Room-obl in water is", "natural": "There is water in the room" }
+      ],
+      "drills": [
+        {
+          "type": "slot_build",
+          "prompt": "Build: 'Where is the market?'",
+          "tiles": ["है", "बाज़ार", "कहाँ"],
+          "expected_target": "बाज़ार कहाँ है",
+          "hint": "बाज़ार (market) + कहाँ (where) + है (is)"
+        },
+        {
+          "type": "phonetic_type",
+          "prompt": "Type: 'What is your name?' (aapka naam kya hai)",
+          "expected_target": "आपका नाम क्या है",
+          "accepted_roman": ["aapka naam kya hai", "apka naam kya hai"],
+          "hint": "aapka naam kya hai"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "index": 6,
+      "title": "50–60 min: Instant Past/Future & Live Boss Gauntlet",
+      "duration_min": 10,
+      "pattern_formula": "Past 'was/were': था / थी / थे  |  Future 'will': [Stem] + ऊँगा/ऊँगी (I), एँगे/एँगी (we/you), एगा/एगी (he/she)",
+      "key_points": [
+        "Swap हूँ/है/हैं for था (m.sg), थी (f), थे (m.pl) to jump straight into the past: यह अच्छा था (That was good).",
+        "Future shortcut: मैं जाऊँगा (I will go - m), मैं जाऊँगी (I will go - f), फिर मिलेंगे (We will meet again / See you!).",
+        "You now have the full skeleton of Hindi! Jump into the Sentence Builder and Offline Dual-User Chat to practice live."
+      ],
+      "examples": [
+        { "target": "यह अच्छा था", "translit": "yah achha tha", "literal": "This good was", "natural": "That was good" },
+        { "target": "मैं कल जाऊँगा", "translit": "main kal jaaunga", "literal": "I tomorrow go-will", "natural": "I will go tomorrow" },
+        { "target": "फिर मिलेंगे", "translit": "phir milenge", "literal": "Again meet-will", "natural": "See you again!" },
+        { "target": "धन्यवाद", "translit": "dhanyavaad", "literal": "thanks", "natural": "Thank you" }
+      ],
+      "drills": [
+        {
+          "type": "phonetic_type",
+          "prompt": "Final Boss: Type 'Thank you' (dhanyavaad)",
+          "expected_target": "धन्यवाद",
+          "accepted_roman": ["dhanyavaad", "dhanyawad", "dhanyavad"],
+          "hint": "dhanyavaad"
+        },
+        {
+          "type": "slot_build",
+          "prompt": "Final Boss: Build 'I do not eat an apple' (NEG before VERB!)",
+          "tiles": ["मैं", "हूँ", "खाता", "सेब", "नहीं"],
+          "expected_target": "मैं सेब नहीं खाता हूँ",
+          "hint": "Subject (मैं) + Object (सेब) + Neg (नहीं) + Verb (खाता) + Aux (हूँ)"
+        }
+      ]
+    }
+  ]
+}

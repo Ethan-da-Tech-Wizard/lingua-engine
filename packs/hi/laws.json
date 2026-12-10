@@ -1,0 +1,168 @@
+[
+  {
+    "lawId": "HI-CASE-001",
+    "lang": "hi",
+    "category": "case",
+    "phase": 1,
+    "severity": "error",
+    "i18n": {
+      "en": {
+        "title": "Pronoun + Postposition Fusion",
+        "explanation": "In Hindi, direct pronouns fuse with postpositions like को (to) and ने (ergative): मैं+को → मुझे, मैं+ने → मैंने, वह+ने → उसने, वह+को → उसे, तुम+को → तुम्हें.",
+        "repairTemplate": "Fused '{{found}}' into standard form '{{expected}}'."
+      },
+      "hi": {
+        "title": "सर्वनाम और परसर्ग का संयोग",
+        "explanation": "हिन्दी में सर्वनाम और परसर्ग (को, ने) जुड़कर एक रूप बन जाते हैं: मैं+को → मुझे, मैं+ने → मैंने, वह+ने → उसने, वह+को → उसे, तुम+को → तुम्हें।",
+        "repairTemplate": "'{{found}}' को मानक रूप '{{expected}}' में बदला गया।"
+      },
+      "hi-Latn": {
+        "title": "Sarvanaam aur Postposition ka Fusion",
+        "explanation": "Hindi mein pronoun aur postposition (ko, ne) milkar ek word ban jaate hain: main+ko → mujhe, main+ne → maine, vah+ne → usne, vah+ko → use, tum+ko → tumhein.",
+        "repairTemplate": "'{{found}}' ko sahi roop '{{expected}}' mein badla gaya."
+      }
+    },
+    "examples": [
+      { "invalid": "मैं को पानी चाहिए", "valid": "मुझे पानी चाहिए", "translit": "mujhe paani chahiye" },
+      { "invalid": "वह ने खाना खाया", "valid": "उसने खाना खाया", "translit": "usne khaana khaaya" }
+    ]
+  },
+  {
+    "lawId": "HI-CASE-002",
+    "lang": "hi",
+    "category": "case",
+    "phase": 1,
+    "severity": "error",
+    "i18n": {
+      "en": {
+        "title": "Oblique Case Before Postpositions",
+        "explanation": "Masculine singular nouns ending in -आ (like लड़का, कमरा) change to -ए (लड़के, कमरे) before any postposition (को, में, पर, से, ने).",
+        "repairTemplate": "Changed '{{found}}' to oblique form '{{expected}}' before postposition."
+      },
+      "hi": {
+        "title": "परसर्ग से पहले तिर्यक (Oblique) रूप",
+        "explanation": "आकारांत पुल्लिंग एकवचन संज्ञा (जैसे लड़का, कमरा) परसर्ग (को, में, पर, से, ने) से पहले '-ए' रूप (लड़के, कमरे) में बदल जाती है।",
+        "repairTemplate": "परसर्ग से पहले '{{found}}' को तिर्यक रूप '{{expected}}' में बदला गया।"
+      },
+      "hi-Latn": {
+        "title": "Postposition se pehle Oblique Case",
+        "explanation": "Masculine singular nouns jo '-aa' par khatam hote hain (jaise ladka, kamra), postposition (ko, mein, par, se, ne) se pehle '-e' (ladke, kamre) ban jaate hain.",
+        "repairTemplate": "Postposition se pehle '{{found}}' ko oblique roop '{{expected}}' kiya gaya."
+      }
+    },
+    "examples": [
+      { "invalid": "लड़का को किताब दो", "valid": "लड़के को किताब दो", "translit": "ladke ko kitaab do" },
+      { "invalid": "कमरा में पानी है", "valid": "कमरे में पानी है", "translit": "kamre mein paani hai" }
+    ]
+  },
+  {
+    "lawId": "HI-NEG-001",
+    "lang": "hi",
+    "category": "negation",
+    "phase": 2,
+    "severity": "error",
+    "i18n": {
+      "en": {
+        "title": "Negation 'नहीं' Placement Before Verb",
+        "explanation": "In standard Hindi, the negation marker नहीं (nahin) sits directly before the main verb (or before the copula when there is no other verb).",
+        "repairTemplate": "Moved negation 'नहीं' directly before the verb."
+      },
+      "hi": {
+        "title": "नकारात्मक शब्द 'नहीं' का स्थान",
+        "explanation": "मानक हिन्दी में 'नहीं' मुख्य क्रिया से ठीक पहले (या मुख्य क्रिया न होने पर सहायक क्रिया से पहले) आता है।",
+        "repairTemplate": "'नहीं' को क्रिया से ठीक पहले रखा गया।"
+      },
+      "hi-Latn": {
+        "title": "'Nahin' ka Sahi Sthaan (Verb se Pehle)",
+        "explanation": "Standard Hindi mein 'nahin' main verb se theek pehle lagta hai (jaise 'main nahin khaata hoon').",
+        "repairTemplate": "'नहीं' ko verb se theek pehle shift kiya gaya."
+      }
+    },
+    "examples": [
+      { "invalid": "मैं खाता नहीं हूँ", "valid": "मैं नहीं खाता हूँ", "translit": "main nahin khaata hoon" }
+    ]
+  },
+  {
+    "lawId": "HI-AGR-001",
+    "lang": "hi",
+    "category": "agreement",
+    "phase": 3,
+    "severity": "error",
+    "i18n": {
+      "en": {
+        "title": "Present Copula 'होना' Agreement",
+        "explanation": "The present 'to be' verb must match the subject: मैं → हूँ, तुम → हो, यह/वह → है, आप/हम/वे → हैं.",
+        "repairTemplate": "Changed copula '{{found}}' to '{{expected}}' to match subject '{{subject}}'."
+      },
+      "hi": {
+        "title": "'होना' क्रिया का कर्ता से मेल",
+        "explanation": "वर्तमान काल में 'होना' क्रिया कर्ता के अनुसार बदलती है: मैं → हूँ, तुम → हो, यह/वह → है, आप/हम/वे → हैं।",
+        "repairTemplate": "कर्ता '{{subject}}' के साथ मेल के लिए '{{found}}' को '{{expected}}' में बदला गया।"
+      },
+      "hi-Latn": {
+        "title": "'Hona' Verb ka Subject se Mel",
+        "explanation": "Present tense mein 'hona' subject ke hisaab se badalta hai: main → hoon, tum → ho, yah/vah → hai, aap/hum/ve → hain.",
+        "repairTemplate": "Subject '{{subject}}' ke liye '{{found}}' ko '{{expected}}' kiya gaya."
+      }
+    },
+    "examples": [
+      { "invalid": "मैं छात्र है", "valid": "मैं छात्र हूँ", "translit": "main chhatra hoon" },
+      { "invalid": "तुम खुश हैं", "valid": "तुम खुश हो", "translit": "tum khush ho" }
+    ]
+  },
+  {
+    "lawId": "HI-AGR-002",
+    "lang": "hi",
+    "category": "agreement",
+    "phase": 3,
+    "severity": "error",
+    "i18n": {
+      "en": {
+        "title": "Habitual Participle Gender & Number Agreement (-ता / -ती / -ते)",
+        "explanation": "Habitual verbs agree with the subject's gender and number: masculine singular → -ता (खाता), feminine → -ती (खाती), masculine plural / polite आप / तुम → -ते (खाते).",
+        "repairTemplate": "Changed verb '{{found}}' to '{{expected}}' to match subject gender/number."
+      },
+      "hi": {
+        "title": "सामान्य वर्तमान कृदंत (-ता / -ती / -ते) का लिंग-वचन मेल",
+        "explanation": "क्रिया का रूप कर्ता के लिंग और वचन के अनुसार होता है: पुल्लिंग एकवचन → -ता, स्त्रीलिंग → -ती, पुल्लिंग बहुवचन / आप / तुम → -ते।",
+        "repairTemplate": "कर्ता के लिंग/वचन के अनुसार '{{found}}' को '{{expected}}' में बदला गया।"
+      },
+      "hi-Latn": {
+        "title": "Habitual Verb (-ta / -ti / -te) Gender aur Number Agreement",
+        "explanation": "Verb subject ke gender aur number ke hisaab se badalta hai: masculine singular → -ta, feminine → -ti, plural / aap / tum → -te.",
+        "repairTemplate": "Subject ke gender/number ke liye '{{found}}' ko '{{expected}}' kiya gaya."
+      }
+    },
+    "examples": [
+      { "invalid": "लड़की किताब पढ़ता है", "valid": "लड़की किताब पढ़ती है", "translit": "ladki kitaab padhti hai" },
+      { "invalid": "हम पानी पीता हैं", "valid": "हम पानी पीते हैं", "translit": "hum paani peete hain" }
+    ]
+  },
+  {
+    "lawId": "HI-ORD-001",
+    "lang": "hi",
+    "category": "word_order",
+    "phase": 4,
+    "severity": "error",
+    "i18n": {
+      "en": {
+        "title": "Hindi SOV Word Order (Verb at the End)",
+        "explanation": "Hindi is a Subject–Object–Verb (SOV) language. Objects and complements come BEFORE the verb complex, and the finite verb/auxiliary sits at the end.",
+        "repairTemplate": "Reordered clause to standard Hindi SOV order: '{{expected}}'."
+      },
+      "hi": {
+        "title": "हिन्दी वाक्य क्रम (कर्ता – कर्म – क्रिया / SOV)",
+        "explanation": "हिन्दी में वाक्य का मानक क्रम कर्ता – कर्म – क्रिया (SOV) होता है। कर्म क्रिया से पहले आता है और मुख्य/सहायक क्रिया वाक्य के अंत में रहती है।",
+        "repairTemplate": "वाक्य को मानक हिन्दी SOV क्रम में व्यवस्थित किया गया: '{{expected}}'।"
+      },
+      "hi-Latn": {
+        "title": "Hindi SOV Word Order (Verb Ant Mein)",
+        "explanation": "Hindi mein sentence order Subject – Object – Verb (SOV) hota hai. Object verb se pehle aata hai aur verb/aux bilkul end mein.",
+        "repairTemplate": "Sentence ko standard Hindi SOV order mein set kiya gaya: '{{expected}}'."
+      }
+    },
+    "examples": [
+      { "invalid": "मैं खाता हूँ सेब", "valid": "मैं सेब खाता हूँ", "translit": "main seb khaata hoon" }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "inflections": [
+    {
+      "id": "hi.noun.m_aa.oblique.sg",
+      "pos": "NOUN",
+      "match": { "declension": "m_aa_stem", "case": "oblique", "number": "sg" },
+      "op": { "type": "replace_suffix", "strip": "ा", "add": "े" }
+    }
+  ],
+  "fusions": [
+    { "leftLemma": "मैं", "rightLemma": "को", "surface": "मुझे", "case": "dative" },
+    { "leftLemma": "मैं", "rightLemma": "ने", "surface": "मैंने", "case": "ergative" },
+    { "leftLemma": "वह", "rightLemma": "ने", "surface": "उसने", "case": "ergative" },
+    { "leftLemma": "वह", "rightLemma": "को", "surface": "उसे", "case": "dative" },
+    { "leftLemma": "यह", "rightLemma": "ने", "surface": "इसने", "case": "ergative" },
+    { "leftLemma": "यह", "rightLemma": "को", "surface": "इसे", "case": "dative" },
+    { "leftLemma": "तुम", "rightLemma": "को", "surface": "तुम्हें", "case": "dative" },
+    { "leftLemma": "हम", "rightLemma": "को", "surface": "हमें", "case": "dative" },
+    { "leftLemma": "वे", "rightLemma": "ने", "surface": "उन्होंने", "case": "ergative" },
+    { "leftLemma": "वे", "rightLemma": "को", "surface": "उन्हें", "case": "dative" }
+  ],
+  "paradigms": {
+    "copula_present": {
+      "1.sg": "हूँ",
+      "2.sg.intimate": "है",
+      "2.sg.familiar": "हो",
+      "2.pl.formal": "हैं",
+      "1.pl": "हैं",
+      "3.sg": "है",
+      "3.pl": "हैं"
+    },
+    "habitual_suffix": {
+      "m.sg": "ता",
+      "f.sg": "ती",
+      "f.pl": "ती",
+      "m.pl": "ते"
+    }
+  }
+}

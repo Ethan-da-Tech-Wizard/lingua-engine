@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lingua Engine — Offline Multi-Language Platform</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-top">
+      <div>
+        <h1 id="app-title">Lingua Engine</h1>
+        <p id="status-banner" class="subtitle" aria-live="polite">Loading offline engine...</p>
+      </div>
+      <div class="lang-controls" aria-label="Language Selection">
+        <div class="select-group">
+          <label for="ui-lang-select" id="label-ui-lang">UI Language</label>
+          <select id="ui-lang-select">
+            <option value="en">English (en)</option>
+            <option value="hi">हिन्दी (hi)</option>
+            <option value="hi-Latn">Hinglish (hi-Latn)</option>
+          </select>
+        </div>
+        <div class="select-group">
+          <label for="src-lang-select" id="label-src-lang">Source</label>
+          <select id="src-lang-select">
+            <option value="en" selected>English (en)</option>
+            <option value="hi">Hindi (hi)</option>
+          </select>
+        </div>
+        <div class="select-group">
+          <label for="tgt-lang-select" id="label-tgt-lang">Target</label>
+          <select id="tgt-lang-select">
+            <option value="hi" selected>Hindi (hi)</option>
+            <option value="en">English (en)</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <nav aria-label="Primary">
+      <div class="tablist" role="tablist" aria-label="Workspace Sections">
+        <button role="tab" id="tab-course" aria-selected="true" aria-controls="panel-course" class="tab-btn active">1-Hour Crash Course</button>
+        <button role="tab" id="tab-dict" aria-selected="false" aria-controls="panel-dict" class="tab-btn" tabindex="-1">Dictionary &amp; Typing</button>
+        <button role="tab" id="tab-laws" aria-selected="false" aria-controls="panel-laws" class="tab-btn" tabindex="-1">Language Laws</button>
+        <button role="tab" id="tab-builder" aria-selected="false" aria-controls="panel-builder" class="tab-btn" tabindex="-1">Sentence Engine</button>
+        <button role="tab" id="tab-chat" aria-selected="false" aria-controls="panel-chat" class="tab-btn" tabindex="-1">Offline Chat</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- TAB 1: 1-HOUR CRASH COURSE -->
+    <section id="panel-course" role="tabpanel" aria-labelledby="tab-course" class="panel">
+      <div class="card highlight-card">
+        <span class="badge">For English Speakers Learning Hindi</span>
+        <h2 id="course-title">Hindi Crash Course — For English Speakers Learning Hindi</h2>
+        <p id="course-subtitle" class="muted">Non-school, pattern-first 60-minute crash course to read, phonetically type, and build real Hindi sentences.</p>
+        <div id="course-module-nav" class="pill-row"></div>
+      </div>
+      <div id="course-module-body" class="stack"></div>
+    </section>
+
+    <!-- TAB 2: DICTIONARY & PHONETIC TYPING -->
+    <section id="panel-dict" role="tabpanel" aria-labelledby="tab-dict" class="panel" hidden>
+      <div class="grid-2">
+        <div class="card">
+          <h2>Offline Dictionary Search (SQLite FTS5)</h2>
+          <p class="muted">Search in Devanagari (<code>पानी</code>), Hinglish (<code>paani</code>), or English (<code>water</code>).</p>
+          <div class="input-row">
+            <label for="dict-query" class="visually-hidden">Search dictionary</label>
+            <input id="dict-query" type="search" placeholder="Try: water, paani, पानी, book, नमस्ते..." autocomplete="off" />
+            <button id="dict-search-btn" class="btn primary">Search</button>
+          </div>
+          <div id="dict-meta" class="muted small" aria-live="polite"></div>
+          <div id="dict-results" class="stack"></div>
+        </div>
+
+        <div class="card">
+          <h2>Live Phonetic Hindi Typing Pad</h2>
+          <p class="muted">Type Hinglish (e.g. <code>namaste, mujhe paani chahiye</code>) to convert live into Devanagari.</p>
+          <label for="ime-input">Type Romanized / Hinglish</label>
+          <textarea id="ime-input" rows="3" placeholder="main theek hoon, mujhe chaay chahiye"></textarea>
+          <label for="ime-output">Live Devanagari Output</label>
+          <div id="ime-output" class="script-box deva" aria-live="polite"></div>
+          <div class="input-row">
+            <button id="ime-copy-btn" class="btn">Copy Devanagari</button>
+            <button id="ime-send-builder-btn" class="btn">Check in Sentence Engine</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: BILINGUAL LANGUAGE LAWS -->
+    <section id="panel-laws" role="tabpanel" aria-labelledby="tab-laws" class="panel" hidden>
+      <div class="card">
+        <div class="row-between">
+          <div>
+            <h2>Bilingual Language Laws</h2>
+            <p class="muted">Read Hindi or English grammar laws in English, Hindi (Devanagari), or Hinglish.</p>
+          </div>
+          <div class="select-group">
+            <label for="laws-lang-select">Laws For Language</label>
+            <select id="laws-lang-select">
+              <option value="hi">Hindi (hi)</option>
+              <option value="en">English (en)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div id="laws-list" class="stack"></div>
+    </section>
+
+    <!-- TAB 4: SENTENCE BUILDER & DETERMINISTIC GRAMMAR ENGINE -->
+    <section id="panel-builder" role="tabpanel" aria-labelledby="tab-builder" class="panel" hidden>
+      <div class="card">
+        <div class="row-between">
+          <div>
+            <h2>Deterministic Grammar Engine &amp; Sentence Builder</h2>
+            <p class="muted">Build a sentence with tiles or type freely (Hindi Devanagari, Hinglish, or English). The engine validates against Language Laws and offers a deterministic fix.</p>
+          </div>
+          <div class="select-group">
+            <label for="builder-lang-select">Check Language</label>
+            <select id="builder-lang-select">
+              <option value="hi">Hindi (hi)</option>
+              <option value="en">English (en)</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="builder-input">Sentence to Validate</label>
+        <div class="input-row">
+          <input id="builder-input" type="text" class="large-input" placeholder="Try broken Hindi: मैं खाता हूँ सेब  or  लड़का को किताब दो" />
+          <button id="builder-validate-btn" class="btn primary">Validate Sentence</button>
+          <button id="builder-clear-btn" class="btn">Clear</button>
+        </div>
+
+        <div class="pill-row">
+          <span class="muted small">Quick Test Cases:</span>
+          <button class="chip" data-sample-lang="hi" data-sample="मैं को पानी चाहिए">मैं को पानी चाहिए (Fusion)</button>
+          <button class="chip" data-sample-lang="hi" data-sample="लड़का को किताब दो">लड़का को किताब दो (Oblique)</button>
+          <button class="chip" data-sample-lang="hi" data-sample="मैं खाता हूँ सेब">मैं खाता हूँ सेब (SOV Order)</button>
+          <button class="chip" data-sample-lang="hi" data-sample="लड़की किताब पढ़ता है">लड़की किताब पढ़ता है (Gender)</button>
+          <button class="chip" data-sample-lang="en" data-sample="Me am happy">Me am happy (Case)</button>
+          <button class="chip" data-sample-lang="en" data-sample="He don't likes a apple">He don't likes a apple (Multi-law)</button>
+        </div>
+
+        <div id="builder-verdict" aria-live="polite"></div>
+      </div>
+
+      <div class="card">
+        <h3>Word Tile Builder (Click tiles to assemble)</h3>
+        <div id="builder-tiles" class="stack"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: OFFLINE DUAL-USER & EPHEMERAL 1-USE KEY CHAT -->
+    <section id="panel-chat" role="tabpanel" aria-labelledby="tab-chat" class="panel" hidden>
+      <div class="card">
+        <div class="row-between">
+          <div>
+            <h2>Offline Dual-User Translator Chat</h2>
+            <p class="muted">100% zero-internet chat with instant translation, phonetic transliteration, and word-by-word glosses.</p>
+          </div>
+          <div class="pill-row">
+            <button id="chat-mode-same" class="btn primary">Mode A: Same Device</button>
+            <button id="chat-mode-lan" class="btn">Mode B: 1-Use Key (Local LAN)</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mode A: Same Device -->
+      <div id="chat-same-container" class="stack">
+        <div class="card">
+          <div class="row-between">
+            <h3>Same-Device Split Conversation</h3>
+            <label class="inline-check">
+              <input type="checkbox" id="chat-flip-toggle" />
+              <span>Rotate Person B 180° (Face-to-Face Tabletop)</span>
+            </label>
+          </div>
+          <div class="grid-2">
+            <div class="composer-box">
+              <label for="same-a-input">Person A (<span id="same-a-lang-label">en</span>)</label>
+              <div class="input-row">
+                <input id="same-a-input" type="text" placeholder="Type in English (e.g. I need water)..." />
+                <button id="same-a-send" class="btn primary">Send A</button>
+              </div>
+            </div>
+            <div class="composer-box" id="same-b-box">
+              <label for="same-b-input">Person B (<span id="same-b-lang-label">hi</span> — Devanagari or Hinglish)</label>
+              <div class="input-row">
+                <input id="same-b-input" type="text" placeholder="Type Hindi or Hinglish (e.g. namaste, main theek hoon)..." />
+                <button id="same-b-send" class="btn primary">Send B</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="same-chat-stream" class="stack" aria-live="polite"></div>
+      </div>
+
+      <!-- Mode B: 1-Use Key LAN Chat -->
+      <div id="chat-lan-container" class="stack" hidden>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Host: Create 1-Use Ephemeral Key</h3>
+            <p class="muted">Key expires in 120 seconds and is <strong>permanently burned</strong> the instant a Guest joins. RAM-only, zero internet.</p>
+            <button id="lan-create-btn" class="btn primary">Generate 1-Use Key</button>
+            <button id="lan-close-btn" class="btn danger" hidden>End &amp; Wipe Session</button>
+            <div id="lan-host-info" class="stack"></div>
+          </div>
+
+          <div class="card">
+            <h3>Guest: Join with 1-Use Key</h3>
+            <label for="lan-join-sid">Session ID</label>
+            <input id="lan-join-sid" type="text" placeholder="Paste Session ID from Host" />
+            <label for="lan-join-code">1-Use Pairing Code</label>
+            <input id="lan-join-code" type="text" placeholder="XXXX-XXXX" />
+            <button id="lan-join-btn" class="btn primary">Join &amp; Burn Key</button>
+            <div id="lan-join-status" class="muted" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div id="lan-active-box" class="card" hidden>
+          <h3 id="lan-active-title">Encrypted Local Chat Active</h3>
+          <div class="input-row">
+            <label for="lan-msg-input" class="visually-hidden">Encrypted message</label>
+            <input id="lan-msg-input" type="text" placeholder="Type in your language..." />
+            <button id="lan-msg-send" class="btn primary">Send Encrypted</button>
+          </div>
+          <div id="lan-chat-stream" class="stack" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Lingua Engine (MIT) — 100% Offline Open-Source Language Platform. Dictionary data attributed to Wiktionary / Kaikki.org (CC-BY-SA 4.0).</p>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

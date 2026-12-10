@@ -1,0 +1,195 @@
+[
+  {
+    "lawId": "EN-CASE-001",
+    "lang": "en",
+    "category": "case",
+    "phase": 1,
+    "severity": "error",
+    "i18n": {
+      "en": {
+        "title": "Subject vs. Object Pronoun Case",
+        "explanation": "Use nominative pronouns (I, he, she, we, they) as subjects, and accusative pronouns (me, him, her, us, them) as objects.",
+        "repairTemplate": "Changed pronoun '{{found}}' to '{{expected}}' for its clause role."
+      },
+      "hi": {
+        "title": "कर्ता (Subject) बनाम कर्म (Object) सर्वनाम रूप",
+        "explanation": "अंग्रेज़ी में कर्ता के लिए I, he, she, we, they और कर्म के लिए me, him, her, us, them का प्रयोग होता है।",
+        "repairTemplate": "वाक्य में भूमिका के अनुसार सर्वनाम '{{found}}' को '{{expected}}' में बदला गया।"
+      },
+      "hi-Latn": {
+        "title": "Subject vs Object Pronoun Case",
+        "explanation": "English mein subject ke liye I, he, she, we, they aur object ke liye me, him, her, us, them use hota hai.",
+        "repairTemplate": "Sentence role ke hisaab se pronoun '{{found}}' ko '{{expected}}' kiya gaya."
+      }
+    },
+    "examples": [
+      { "invalid": "Me am happy", "valid": "I am happy" },
+      { "invalid": "She likes I", "valid": "She likes me" }
+    ]
+  },
+  {
+    "lawId": "EN-ART-001",
+    "lang": "en",
+    "category": "articles",
+    "phase": 1,
+    "severity": "error",
+    "i18n": {
+      "en": {
+        "title": "Indefinite Article 'a' vs 'an' (Sound Rule)",
+        "explanation": "Use 'an' before vowel SOUNDS (an apple, an hour, an honest person) and 'a' before consonant SOUNDS (a book, a university, a one-way street).",
+        "repairTemplate": "Changed article '{{found}}' to '{{expected}}' before '{{next_word}}'."
+      },
+      "hi": {
+        "title": "अनिश्चित उपपद 'a' और 'an' का ध्वनि नियम",
+        "explanation": "स्वर ध्वनि (vowel sound) से पहले 'an' (जैसे an apple, an hour) और व्यंजन ध्वनि (consonant sound) से पहले 'a' (जैसे a book, a university) लगता है।",
+        "repairTemplate": "'{{next_word}}' की ध्वनि के अनुसार '{{found}}' को '{{expected}}' में बदला गया।"
+      },
+      "hi-Latn": {
+        "title": "Article 'a' aur 'an' ka Sound Rule",
+        "explanation": "Vowel sound se pehle 'an' (an apple, an hour) aur consonant sound se pehle 'a' (a book, a university) lagta hai.",
+        "repairTemplate": "'{{next_word}}' ke sound ke hisaab se '{{found}}' ko '{{expected}}' kiya gaya."
+      }
+    },
+    "examples": [
+      { "invalid": "I eat a apple", "valid": "I eat an apple" },
+      { "invalid": "She is at an university", "valid": "She is at a university" }
+    ]
+  },
+  {
+    "lawId": "EN-AUX-001",
+    "lang": "en",
+    "category": "auxiliaries",
+    "phase": 2,
+    "severity": "error",
+    "i18n": {
+      "en": {
+        "title": "Auxiliary 'do/does/did' Agreement & Base Verb",
+        "explanation": "Use 'does/doesn't' with 3rd-person singular subjects (he/she/it), and always keep the main verb in its bare base form after do/does/did.",
+        "repairTemplate": "Fixed auxiliary/verb pair '{{found}}' to '{{expected}}'."
+      },
+      "hi": {
+        "title": "सहायक क्रिया 'do/does/did' और मुख्य क्रिया का मूल रूप",
+        "explanation": "एकवचन अन्य पुरुष (he/she/it) के साथ 'does/doesn't' लगता है, और do/does/did के बाद मुख्य क्रिया हमेशा अपने मूल (base) रूप में रहती है।",
+        "repairTemplate": "सहायक व मुख्य क्रिया '{{found}}' को '{{expected}}' में सुधारा गया।"
+      },
+      "hi-Latn": {
+        "title": "'do/does/did' Agreement aur Base Verb",
+        "explanation": "He/she/it ke saath 'does/doesn't' lagta hai, aur do/does/did ke baad main verb hamesha base form mein rehta hai (jaise 'doesn't like', 'likes' nahi).",
+        "repairTemplate": "Auxiliary/verb '{{found}}' ko '{{expected}}' mein theek kiya gaya."
+      }
+    },
+    "examples": [
+      { "invalid": "He don't likes it", "valid": "He doesn't like it" }
+    ]
+  },
+  {
+    "lawId": "EN-NEG-001",
+    "lang": "en",
+    "category": "negation",
+    "phase": 2,
+    "severity": "error",
+    "i18n": {
+      "en": {
+        "title": "No Double Negation in Standard English",
+        "explanation": "Standard English uses one negative marker per clause. Replace the second negative (nothing, nobody, nowhere) with anything, anybody, anywhere.",
+        "repairTemplate": "Replaced double negative '{{found}}' with '{{expected}}'."
+      },
+      "hi": {
+        "title": "मानक अंग्रेज़ी में दोहरा निषेध (Double Negative) नहीं",
+        "explanation": "मानक अंग्रेज़ी के एक वाक्य में एक ही नकारात्मक शब्द होता है। दूसरे नकारात्मक शब्द (nothing, nobody) को anything, anybody में बदलें।",
+        "repairTemplate": "दोहरे निषेध '{{found}}' को '{{expected}}' में बदला गया।"
+      },
+      "hi-Latn": {
+        "title": "Standard English mein Double Negative Mana Hai",
+        "explanation": "Ek clause mein sirf ek negative word aata hai. Dusre negative (nothing, nobody) ko anything, anybody mein badlein.",
+        "repairTemplate": "Double negative '{{found}}' ko '{{expected}}' kiya gaya."
+      }
+    },
+    "examples": [
+      { "invalid": "I don't know nothing", "valid": "I don't know anything" }
+    ]
+  },
+  {
+    "lawId": "EN-AGR-001",
+    "lang": "en",
+    "category": "agreement",
+    "phase": 3,
+    "severity": "error",
+    "i18n": {
+      "en": {
+        "title": "Copula 'be' Subject Agreement (am / is / are)",
+        "explanation": "The verb 'be' must match its subject: I → am, he/she/it → is, you/we/they → are.",
+        "repairTemplate": "Changed '{{found}}' to '{{expected}}' to agree with subject '{{subject}}'."
+      },
+      "hi": {
+        "title": "'be' क्रिया (am / is / are) का कर्ता से मेल",
+        "explanation": "'be' क्रिया कर्ता के अनुसार बदलती है: I → am, he/she/it → is, you/we/they → are।",
+        "repairTemplate": "कर्ता '{{subject}}' के साथ मेल के लिए '{{found}}' को '{{expected}}' में बदला गया।"
+      },
+      "hi-Latn": {
+        "title": "'be' Verb (am / is / are) ka Subject Agreement",
+        "explanation": "'be' verb subject ke hisaab se badalta hai: I → am, he/she/it → is, you/we/they → are.",
+        "repairTemplate": "Subject '{{subject}}' ke liye '{{found}}' ko '{{expected}}' kiya gaya."
+      }
+    },
+    "examples": [
+      { "invalid": "She are happy", "valid": "She is happy" },
+      { "invalid": "They is happy", "valid": "They are happy" }
+    ]
+  },
+  {
+    "lawId": "EN-AGR-002",
+    "lang": "en",
+    "category": "agreement",
+    "phase": 3,
+    "severity": "error",
+    "i18n": {
+      "en": {
+        "title": "Present Simple 3rd-Person Singular (-s)",
+        "explanation": "In present simple, add -s/-es for he/she/it (He eats), and use the base form for I/you/we/they (I eat).",
+        "repairTemplate": "Changed verb '{{found}}' to '{{expected}}' to agree with subject '{{subject}}'."
+      },
+      "hi": {
+        "title": "सामान्य वर्तमान काल में अन्य पुरुष एकवचन (-s)",
+        "explanation": "सामान्य वर्तमान काल में he/she/it के साथ क्रिया में -s/-es जुड़ता है (He eats), जबकि I/you/we/they के साथ मूल रूप (I eat) रहता है।",
+        "repairTemplate": "कर्ता '{{subject}}' के साथ मेल के लिए क्रिया '{{found}}' को '{{expected}}' में बदला गया।"
+      },
+      "hi-Latn": {
+        "title": "Present Simple 3rd-Person Singular (-s)",
+        "explanation": "He/she/it ke saath verb mein -s/-es lagta hai (He eats), aur I/you/we/they ke saath base verb (I eat).",
+        "repairTemplate": "Subject '{{subject}}' ke liye verb '{{found}}' ko '{{expected}}' kiya gaya."
+      }
+    },
+    "examples": [
+      { "invalid": "He eat an apple", "valid": "He eats an apple" },
+      { "invalid": "I eats an apple", "valid": "I eat an apple" }
+    ]
+  },
+  {
+    "lawId": "EN-ORD-001",
+    "lang": "en",
+    "category": "word_order",
+    "phase": 4,
+    "severity": "error",
+    "i18n": {
+      "en": {
+        "title": "English SVO Word Order (Subject–Verb–Object)",
+        "explanation": "English is a Subject–Verb–Object (SVO) language. The verb comes right after the subject and before the object.",
+        "repairTemplate": "Reordered clause to standard English SVO order: '{{expected}}'."
+      },
+      "hi": {
+        "title": "अंग्रेज़ी वाक्य क्रम (कर्ता – क्रिया – कर्म / SVO)",
+        "explanation": "अंग्रेज़ी में मानक वाक्य क्रम कर्ता – क्रिया – कर्म (SVO) होता है। क्रिया कर्ता के तुरंत बाद और कर्म से पहले आती है।",
+        "repairTemplate": "वाक्य को मानक अंग्रेज़ी SVO क्रम में व्यवस्थित किया गया: '{{expected}}'।"
+      },
+      "hi-Latn": {
+        "title": "English SVO Word Order (Subject–Verb–Object)",
+        "explanation": "English mein standard sentence order Subject – Verb – Object (SVO) hota hai. Verb subject ke baad aur object se pehle aata hai.",
+        "repairTemplate": "Sentence ko standard English SVO order mein set kiya gaya: '{{expected}}'."
+      }
+    },
+    "examples": [
+      { "invalid": "I an apple eat", "valid": "I eat an apple" }
+    ]
+  }
+]

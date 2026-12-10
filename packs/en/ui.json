@@ -1,0 +1,17 @@
+{
+  "en": {
+    "app_title": "Lingua Engine — Offline Multi-Language Platform",
+    "nav_course": "1-Hour Crash Course",
+    "nav_dict": "Dictionary & Search",
+    "nav_laws": "Language Laws",
+    "nav_builder": "Sentence Builder & Engine",
+    "nav_chat": "Offline Dual-User Chat",
+    "label_ui_lang": "UI Language",
+    "label_src_lang": "Source Language",
+    "label_tgt_lang": "Target Language",
+    "status_valid": "GRAMMATICALLY VALID",
+    "status_invalid": "GRAMMATICALLY INCORRECT — FIX AVAILABLE",
+    "btn_check": "Validate Sentence",
+    "btn_apply_fix": "Apply Deterministic Fix"
+  }
+}

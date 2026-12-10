@@ -1,0 +1,24 @@
+{
+  "id": "hi",
+  "name": {
+    "en": "Hindi",
+    "hi": "हिन्दी",
+    "hi-Latn": "Hindi"
+  },
+  "scripts": ["Deva", "Latn"],
+  "defaultScript": "Deva",
+  "direction": "ltr",
+  "canonicalOrder": "SOV",
+  "adpositionType": "postposition",
+  "features": {
+    "gender": ["m", "f"],
+    "number": ["sg", "pl"],
+    "person": ["1", "2", "3"],
+    "honorific": ["intimate", "familiar", "formal"],
+    "case": ["direct", "oblique"]
+  },
+  "tokenizer": {
+    "mode": "whitespace_punct",
+    "unicodeNorm": "NFC"
+  }
+}
